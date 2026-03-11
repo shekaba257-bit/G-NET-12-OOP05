@@ -77,6 +77,49 @@ namespace Assignment_Session05_OOP
 
 
             #endregion
+
+            #region Part02
+            //var cinema = new Cinema();
+            //cinema.Open();
+            //var t1 = new StandardTicket("Inception", "A5", 80);
+            //var t2 = new VIPTicket("Avengers", true, 50, 200);
+            //var t3 = new IMAXTicket("Dune", 130, true);
+            
+            //t1.Book();
+            //t2.Book();
+            //t3.Book();
+            
+            //cinema.AddTicket(t1);
+            //cinema.AddTicket(t2);
+            //cinema.AddTicket(t3);
+            //cinema.PrintAllTickets();
+            
+            //Console.WriteLine("--- Clone Test ---");
+            //var clone = (VIPTicket)t2.Clone();
+            //clone.MovieName = "Interstellar";
+            //clone.Book(); 
+            //Console.Write("Original : ");
+            //t2.Print();
+            
+            //Console.Write("Clone    : ");
+            //clone.Print();
+
+            //Console.WriteLine("\n--- After Cancellation ---");
+            //t1.Cancel();
+            //t1.Print();
+
+            //BookingHelper.PrintAll(new IPrintable[] { t1, t2, t3 });
+
+            //cinema.Close();
+
+ 
+            #endregion
         }
     }
 }
+
+  
+
+
+
+
